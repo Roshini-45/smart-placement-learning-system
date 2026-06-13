@@ -2,6 +2,7 @@
   "name": "smart-learning-placement-system",
   "version": "1.0.0",
   "private": true,
+  "author": "Roshini",
   "workspaces": ["frontend", "backend"],
   "scripts": {
     "start": "npm --prefix backend start",

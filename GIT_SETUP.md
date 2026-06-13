@@ -9,7 +9,7 @@ If this is someone else's repository and you want to work on it:
 1. **Fork the Repository**
    - Go to https://github.com/kantladivyasri/MERN_MAJOR_PROJECT_STUDENT-PERFORMANCE-MANAGEMENT
    - Click "Fork" button (top right)
-   - This creates a copy in your own GitHub account
+   - This creates a copy in your own GitHub account (Roshini-45)
 
 2. **Clone Your Fork**
    ```bash
@@ -75,7 +75,7 @@ If you want to start fresh:
 If you have permission to be added as collaborator:
 
 1. **Ask Repository Owner**
-   - Contact kantladivyasri
+   - Contact Roshini
    - Request collaborator access on GitHub
    - They add you in Settings → Collaborators
 
@@ -233,7 +233,7 @@ git push -u origin main
 
 ## Troubleshooting
 
-### "Permission denied to kantladivyasri"
+### "Permission denied"
 - You don't have write access to that repository
 - Solution: Create your own fork or new repository (see options above)
 
