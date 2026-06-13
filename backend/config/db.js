@@ -37,21 +37,18 @@ const connectDB = async () => {
   }
 
   // Fall back to in-memory MongoDB for fast local dev (no Docker required)
-  if (!MongoMemoryServer) {
-    console.error(
-      "mongodb-memory-server is not installed. Run 'npm install' in backend to enable in-memory MongoDB, or start a local/remote MongoDB and set MONGO_URI. Exiting."
-    );
-    process.exit(1);
-  }
+  try {
+    if (!MongoMemoryServer) {
+      console.error(
+        "mongodb-memory-server is not installed. Run 'npm install' in backend to enable in-memory MongoDB, or start a local/remote MongoDB and set MONGO_URI. Exiting."
+      );
+      process.exit(1);
+    }
 
-  const mongod = await MongoMemoryServer.create();
-  const memUri = mongod.getUri();
-  await mongoose.connect(memUri, connectOptions);
-  console.log("MongoDB Connected (in-memory)");
-  // Keep mongod reference alive so it doesn't shut down while the app runs
-  process._mongod = mongod;
+    const mongod = await MongoMemoryServer.create();
+    const memUri = mongod.getUri();
+    await mongoose.connect(memUri, connectOptions);
     console.log("MongoDB Connected (in-memory)");
-    // Keep mongod reference alive so it doesn't shut down while the app runs
     process._mongod = mongod;
   } catch (error) {
     console.log(error.message);
